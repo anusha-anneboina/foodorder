@@ -1,0 +1,31 @@
+body{
+    background-image: url(images.jpg);
+    background-repeat: no-repeat;
+    background-size: 1578px 750px;
+}
+h1{
+    color: gold;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#text1{
+    margin-top: 150px;
+}
+button{
+    height: 60px;
+    width: 160;
+    background-color: aqua;
+    border-radius: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+button a{
+    color: blue;
+    text-decoration: none;
+}
+#bt1{
+    margin-left: 650px;
+    margin-right: 10px;
+}

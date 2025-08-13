@@ -1,0 +1,69 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.obox{
+    border: solid 1px;
+    height: 550px;
+    background-image: url(abb.jpg);
+    background-repeat: no-repeat;
+    background-size: 1508px 590px;
+}
+#in1{
+    border: solid 1px hidden;
+    height: 50px;
+}
+#in2{
+    border: solid 4px red;
+    height: 548px;
+}
+ul li{
+    border: solid 1px;
+    height: 50px;
+    width: 160px;
+    float: left;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 20px;
+}
+ui{
+    font: none;
+}
+ul li a{
+    color: wheat;
+    font-size: 22px;
+    font-weight: bold;
+}
+ul li:hover{
+    background-color: black;
+}
+h1{
+    color: green;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 110px;
+}
+p{
+    text-align: center;
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
